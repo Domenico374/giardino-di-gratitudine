@@ -1,5 +1,6 @@
 import { Fraunces, Source_Serif_4, Caveat } from 'next/font/google';
 import '../styles/globals.css';
+import RitornoPortale from '../components/RitornoPortale';
 
 // Caratteri scaricati da Next al momento della pubblicazione: niente richieste a Google dal browser.
 const titoli = Fraunces({ subsets: ['latin'], variable: '--font-titoli', axes: ['SOFT', 'opsz'] });
@@ -10,6 +11,7 @@ export default function App({ Component, pageProps }) {
   return (
     <div className={`${titoli.variable} ${testo.variable} ${mano.variable}`}>
       <Component {...pageProps} />
+      <RitornoPortale />
     </div>
   );
 }
